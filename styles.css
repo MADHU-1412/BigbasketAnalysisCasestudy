@@ -1,0 +1,1250 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    line-height: 1.2;
+    color: #000000;
+    background-color: #FFFFFF;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+}
+
+/* Main Container */
+.main-container {
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    overflow-x: hidden;
+}
+
+/* Section Content Wrapper */
+.section-content {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* Section Titles */
+.section-title {
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 1.2em;
+    color: #000000;
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.section-title:hover {
+    color: #333;
+    text-decoration: underline;
+}
+
+/* Tags */
+.tag {
+    text-decoration: none;   /* remove underline */
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4px 21px;
+    background-color: #1C1C1C;
+    color: #FFFFFF;
+    border-radius: 8px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 1.2em;
+    width: 179px;
+    height: 62px;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    vertical-align: middle;
+}
+.tag,
+.tag:link,
+.tag:visited {
+    text-decoration: none;   /* remove underline */
+    color: #FFFFFF;          /* keep white text */
+}
+
+.tag:hover {
+    background-color: #333333;  /* your existing hover effect */
+    transform: translateY(-2px);
+    color: #FFFFFF;             /* prevent turning blue */
+}
+
+
+
+.tag:hover {
+    background-color: #333333;
+    transform: translateY(-2px);
+}
+
+/* Hero Section */
+/* .hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 60px 10%;
+    margin-bottom: 51px;
+    max-width: 100%;
+    overflow: hidden;
+    min-height: 600px;
+} */
+.hero-section {
+    display: flex;
+    align-items: center;        /* vertical alignment */
+    justify-content: center;    /* horizontal centering */
+    gap: 60px;
+    flex-wrap: wrap;            /* helps on smaller laptop screens */
+    text-align: left;         /* ensures text is centered when stacked */
+    margin-top: -40px;
+}
+.hero-content {
+    flex: 1;
+    max-width: 828px;
+    /* min-width: 0; */
+    margin-top: -40px;
+}
+
+.hero-text {
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 1.219em;
+    color: #000000;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+}
+
+.hero-text ul {
+    margin-left: 20px;
+        list-style-type: disc;
+    padding-left: 25px; 
+}
+
+.hero-text li {
+    margin-bottom: 5px;
+    line-height: 1.3em;
+}
+
+/* .hero-image {
+    position: relative;
+    width: 100%;
+     flex: 1;
+    max-width: 900px;
+    height: auto;
+    min-height: 550px;
+    overflow: hidden;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;   
+    align-items: center;
+} */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;    /* centers inside hero-image */
+    align-items: center;
+    margin: 0 auto;             /* ensure it sits in center */
+    text-align: center;
+    margin-top: -40px;
+}
+/* .hero-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    min-height: 500px;
+} */
+ .hero-bg {
+    display: block;
+    margin: 0 auto;             /* force the image itself centered */
+    max-width: 100%;
+    height: auto;
+    transform: scale(0.8);   /* zoom out to 90% of original size */
+    transform-origin: center center; /* keep scaling centered */
+    opacity: 1 !important;
+    transition: none !important;
+}
+
+.logo-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: 180px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+.logo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Dataset Section */
+.dataset-section {
+    padding: 0 5%;
+    margin-bottom: 50px;
+    max-width: 100%;
+}
+.queries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); /* tighter */
+    gap: 40px;     /* smaller gap for alignment */
+    justify-items: center;  /* center all query items */
+}
+
+.query-item {
+    text-align: center;   /* align text below image */
+    max-width: 500px;     /* keep consistent width */
+}
+
+.dataset-info {
+    display: flex;
+    align-items: center;
+    gap: 29px;
+    flex-wrap: wrap;
+    text-align: justify;
+}
+.sql-image img {
+    max-width: 500px;   /* shrink */
+    margin: 0 auto;     /* center it */
+    display: block;
+}
+
+.dataset-image {
+    flex: 1;
+    min-width: 300px;
+    max-width: 800px;
+    height: auto;
+    overflow: hidden;
+
+}
+/* Force dataset image to show immediately */
+.dataset-image img {
+    opacity: 1 !important;
+    transition: none !important;
+}
+
+
+.dataset-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.dataset-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 19px;
+    max-width: 716px;
+    min-width: 300px;
+    flex: 1;
+}
+
+.dataset-text {
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 1.219em;
+    color: #000000;
+    text-align: justify;
+
+}
+
+.dataset-text p {
+    margin-bottom: 15px;
+}
+
+.dataset-text ul {
+    margin-left: 20px;
+}
+
+.dataset-text li {
+    margin-bottom: 10px;
+}
+
+/* SQL Section */
+.sql-section {
+    padding: 0 5%;
+    margin-bottom: 63px;
+    max-width: 100%;
+}
+
+.sql-content {
+    display: flex;
+    align-items: center;
+    gap: 29px;
+    flex-wrap: wrap;
+}
+
+.sql-image {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+    height: auto;
+    overflow: hidden;
+}
+
+.sql-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.sql-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 19px;
+    max-width: 716px;
+    min-width: 300px;
+    flex: 1;
+}
+
+.sql-details h3 {
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 1.2em;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.sql-text {
+    font-family: 'Lato', sans-serif;
+    font-weight: 300;
+    font-size: 28px;
+    line-height: 1.2em;
+    color: #000000;
+    text-align: justify;
+}
+
+.sql-text p {
+    margin-bottom: 15px;
+}
+
+.sql-text ul {
+    margin-left: 20px;
+}
+
+.sql-text li {
+    margin-bottom: 10px;
+}
+
+
+
+
+/* Python Section */
+.python-section {
+    padding: 0 5%;
+    margin-bottom: 51px;
+    max-width: 100%;
+}
+
+.python-content {
+    display: flex;
+    flex-direction: column;
+    gap: 51px;
+}
+
+.python-tools {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 10px;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.python-tools img {
+    flex: 1;
+    min-width: 300px;
+    max-width: 647px;
+    height: auto;
+    object-fit: cover;
+}
+
+.tools-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 19px;
+    max-width: 573px;
+    min-width: 300px;
+    flex: 1;
+}
+
+.tools-text {
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 1.2em;
+    color: #000000;
+    text-align: left;
+}
+
+.tools-text p {
+    margin-bottom: 15px;
+}
+
+/* Visual Analysis */
+.visual-analysis {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+    max-width: 100%;
+}
+
+.visual-analysis h3 {
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 1.2em;
+    color: #000000;
+    text-align: center;
+}
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 8px;
+}
+
+.chart-item {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    width: 100%;
+}
+
+.chart-item img {
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.chart-item img:hover {
+    transform: scale(1.02);
+}
+
+.overlay-chart {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    max-width: 446px;
+    height: auto;
+}
+
+.key-insights {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    flex-wrap: wrap;
+}
+
+.key-insights img {
+    flex: 1;
+    min-width: 300px;
+    max-width: 662px;
+    height: auto;
+    object-fit: cover;
+}
+
+.insights-text {
+    flex: 1;
+    min-width: 300px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 1.248em;
+    color: #000000;
+}
+
+.insights-text p {
+    margin-bottom: 15px;
+}
+
+.insights-text ul {
+    margin-left: 20px;
+}
+
+.insights-text li {
+    margin-bottom: 10px;
+}
+
+/* Power BI Section */
+.powerbi-section {
+    padding: 0 5%;
+    margin-bottom: 79px;
+    max-width: 100%;
+}
+
+.powerbi-content {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+.powerbi-description {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    max-width: 100%;
+    flex-wrap: wrap;
+}
+
+.description-text {
+    flex: 1;
+    min-width: 200px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 26px;
+    line-height: 1.208em;
+    color: #000000;
+}
+
+.description-text p {
+    margin-bottom: 15px;
+}
+
+.powerbi-description img {
+    flex: 1;
+    min-width: 300px;
+    max-width: 640px;
+    height: auto;
+    object-fit: cover;
+}
+
+.powerbi-dashboards {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+.dashboard-main img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 42px;
+    box-shadow: 12px 17px 32.2px 0px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    transform: scale(0.8);
+    transition: transform 0.3s ease;
+}
+
+/* .dashboard-main img:hover {
+    transform: scale(1.02);
+} */
+
+.dashboard-secondary img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.dashboard-secondary img:hover {
+    transform: scale(1.02);
+}
+
+.dashboard-charts {
+    display: flex;              /* switch from grid to flex */
+    flex-direction: column;     /* stack one below the other */
+    gap: 30px;                  /* space between charts */
+    align-items: center;        /* keep them centered */
+}
+
+.dashboard-charts img {
+    width: 100%;                /* responsive full width */
+    max-width: 1000px;           /* consistent size frame */
+    height: auto;
+    border-radius: 16px;        /* rounded edges */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2); /* shadow for elevation */
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-charts img:hover {
+    transform: scale(1.02);
+}
+
+.dashboard-secondary {
+    display: flex;
+    justify-content: center;   /* center horizontally */
+    margin: 20px 0;            /* spacing around video */
+}
+
+.dashboard-secondary video.dashboard-video {
+    width: 100%;
+    max-width: 1000px;          /* same width as other charts */
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    object-fit: cover;
+}
+
+
+/* Responsive Design */
+@media (max-width: 1600px) {
+    .hero-section,
+    .dataset-section,
+    .sql-section,
+    .sql-queries,
+    .python-section,
+    .powerbi-section {
+        padding: 0 5%;
+    }
+}
+
+@media (max-width: 1200px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    
+    .dataset-info,
+    .sql-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    
+    .queries-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .key-insights {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    
+    .powerbi-description {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    
+    .dashboard-charts {
+        grid-template-columns: 1fr;
+    }
+    
+    .python-tools {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section,
+    .dataset-section,
+    .sql-section,
+    .sql-queries,
+    .python-section,
+    .powerbi-section {
+        padding: 0 20px;
+    }
+    
+    .section-title {
+        font-size: 24px;
+    }
+    
+    .hero-text,
+    .dataset-text,
+    .sql-text,
+    .tools-text,
+    .insights-text,
+    .description-text {
+        font-size: 20px;
+    }
+    
+    .tag {
+        font-size: 20px;
+        width: 140px;
+        height: 50px;
+        padding: 4px 15px;
+    }
+    
+    .queries-grid {
+        gap: 30px;
+    }
+    
+    .python-content {
+        gap: 30px;
+    }
+    
+    .visual-analysis {
+        gap: 40px;
+    }
+    
+    .powerbi-content {
+        gap: 30px;
+    }
+    
+    .dashboard-charts {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section,
+    .dataset-section,
+    .sql-section,
+    .sql-queries,
+    .python-section,
+    .powerbi-section {
+        padding: 0 15px;
+    }
+    
+    .section-title {
+        font-size: 20px;
+    }
+    
+    .hero-text,
+    .dataset-text,
+    .sql-text,
+    .tools-text,
+    .insights-text,
+    .description-text {
+        font-size: 18px;
+    }
+    
+    .tag {
+        font-size: 18px;
+        width: 120px;
+        height: 45px;
+        padding: 4px 12px;
+    }
+    
+    .queries-grid {
+        gap: 20px;
+    }
+    
+    .python-content {
+        gap: 20px;
+    }
+    
+    .visual-analysis {
+        gap: 30px;
+    }
+    
+    .powerbi-content {
+        gap: 20px;
+    }
+    
+    .dashboard-charts {
+        gap: 15px;
+    }
+}
+
+/* Ensure images don't overflow */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Fix for very small screens */
+@media (max-width: 360px) {
+    .hero-section,
+    .dataset-section,
+    .sql-section,
+    .sql-queries,
+    .python-section,
+    .powerbi-section {
+        padding: 0 10px;
+    }
+    
+    .section-title {
+        font-size: 18px;
+    }
+    
+    .hero-text,
+    .dataset-text,
+    .sql-text,
+    .tools-text,
+    .insights-text,
+    .description-text {
+        font-size: 16px;
+    }
+    
+    .tag {
+        font-size: 16px;
+        width: 100px;
+        height: 40px;
+        padding: 4px 10px;
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Focus States for Accessibility */
+.tag:focus,
+.chart-item:focus,
+.query-item img:focus,
+.dashboard-main img:focus,
+.dashboard-secondary img:focus,
+.dashboard-charts img:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+
+/* Print Styles */
+@media print {
+    .main-container {
+        max-width: none;
+        margin: 0;
+    }
+    
+    .tag {
+        background-color: #000000 !important;
+        color: #FFFFFF !important;
+        border: 1px solid #000000;
+    }
+}
+
+/* Loading animation for images */
+img {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+img.loaded {
+    opacity: 1;
+}
+
+/* Ensure proper spacing between sections */
+section {
+    margin-bottom: 0;
+}
+
+section:last-child {
+    margin-bottom: 0;
+}
+
+/* Ensure consistent spacing */
+.hero-section,
+.dataset-section,
+.sql-section,
+.sql-queries,
+.python-section,
+.powerbi-section {
+    margin-bottom: 91px;
+}
+
+.sql-section {
+    margin-bottom: 63px;
+}
+
+.sql-queries {
+    margin-bottom: 89px;
+}
+
+.python-section {
+    margin-bottom: 51px;
+}
+
+.powerbi-section {
+    margin-bottom: 79px;
+}
+
+/* Image loading states */
+img[src*="images/"] {
+    min-height: 100px;
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+}
+
+img[src*="/"].loaded {
+    background: none;
+    animation: none;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Ensure proper image display */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Fix for specific image layouts */
+.chart-item img,
+.query-item img,
+.dashboard-charts img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Ensure proper button sizing */
+.tag {
+    box-sizing: border-box;
+    min-height: 62px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Fix for mobile image display */
+@media (max-width: 768px) {
+    img {
+        min-height: 80px;
+    }
+    
+    .tag {
+        min-height: 50px;
+    }
+}
+
+@media (max-width: 480px) {
+    img {
+        min-height: 60px;
+    }
+    
+    .tag {
+        min-height: 45px;
+    }
+}
+/* Back to Top Button */
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 1000;
+  background-color: #1C1C1C;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 30%;
+  padding: 15px;
+  font-size: 22px;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+  display: none; /* hidden by default */
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+#backToTop:hover {
+  background-color: #333333;
+  transform: scale(1.1);
+}
+/* Responsive Design */
+@media (max-width: 1600px) {
+    .hero-section,
+    .dataset-section,
+    .sql-section,
+    .sql-queries,
+    .python-section,
+    .powerbi-section {
+        padding: 0 5%;
+    }
+}
+
+@media (max-width: 1200px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    
+    .dataset-info,
+    .sql-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    
+    .queries-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .key-insights {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    
+    .powerbi-description {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    
+    .dashboard-charts {
+        grid-template-columns: 1fr;
+    }
+    
+    .python-tools {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section,
+    .dataset-section,
+    .sql-section,
+    .sql-queries,
+    .python-section,
+    .powerbi-section {
+        padding: 0 20px;
+    }
+    
+    .section-title {
+        font-size: 24px;
+    }
+    
+    .hero-text,
+    .dataset-text,
+    .sql-text,
+    .tools-text,
+    .insights-text,
+    .description-text {
+        font-size: 20px;
+    }
+    
+    .tag {
+        font-size: 20px;
+        width: 140px;
+        height: 50px;
+        padding: 4px 15px;
+        min-height: 50px;
+    }
+    
+    .queries-grid {
+        gap: 30px;
+    }
+    
+    .python-content {
+        gap: 30px;
+    }
+    
+    .visual-analysis {
+        gap: 40px;
+    }
+    
+    .powerbi-content {
+        gap: 30px;
+    }
+    
+    .dashboard-charts {
+        gap: 20px;
+    }
+
+    img {
+        min-height: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section,
+    .dataset-section,
+    .sql-section,
+    .sql-queries,
+    .python-section,
+    .powerbi-section {
+        padding: 0 15px;
+    }
+    
+    .section-title {
+        font-size: 20px;
+    }
+    
+    .hero-text,
+    .dataset-text,
+    .sql-text,
+    .tools-text,
+    .insights-text,
+    .description-text {
+        font-size: 18px;
+    }
+    
+    .tag {
+        font-size: 18px;
+        width: 120px;
+        height: 45px;
+        padding: 4px 12px;
+        min-height: 45px;
+    }
+    
+    .queries-grid {
+        gap: 20px;
+    }
+    
+    .python-content {
+        gap: 20px;
+    }
+    
+    .visual-analysis {
+        gap: 30px;
+    }
+    
+    .powerbi-content {
+        gap: 20px;
+    }
+    
+    .dashboard-charts {
+        gap: 15px;
+    }
+
+    img {
+        min-height: 60px;
+    }
+}
+
+@media (max-width: 360px) {
+    .hero-section,
+    .dataset-section,
+    .sql-section,
+    .sql-queries,
+    .python-section,
+    .powerbi-section {
+        padding: 0 10px;
+    }
+    
+    .section-title {
+        font-size: 18px;
+    }
+    
+    .hero-text,
+    .dataset-text,
+    .sql-text,
+    .tools-text,
+    .insights-text,
+    .description-text {
+        font-size: 16px;
+    }
+    
+    .tag {
+        font-size: 16px;
+        width: 100px;
+        height: 40px;
+        padding: 4px 10px;
+        min-height: 40px;
+    }
+}
+/* Fix alignment for mobile layouts */
+@media (max-width: 768px) {
+    /* Python section */
+    .python-tools {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;  /* center images & text */
+        justify-content: center;
+    }
+    .python-tools img,
+    .tools-info {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    /* PowerBI description */
+    .powerbi-description {
+        flex-direction: column;
+        align-items: center; 
+        text-align: center;
+    }
+    .powerbi-description img,
+    .description-text {
+        max-width: 100%;
+    }
+
+    /* Key insights section */
+    .key-insights {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .key-insights img,
+    .insights-text {
+        max-width: 100%;
+    }
+
+    /* Problem Statement (if using dataset/sql-text blocks) */
+    .dataset-info,
+    .sql-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .dataset-text,
+    .sql-text {
+        max-width: 100%;
+    }
+}
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;     /* stack image & text */
+        align-items: center;        /* center both */
+        text-align: center;         /* center project overview text */
+        gap: 20px;                  /* reduce spacing */
+        margin-top: 0;              /* remove negative margins */
+    }
+
+    .hero-content {
+        max-width: 100%;            /* allow full width */
+        margin-top: 0;              /* reset desktop offset */
+        text-align: center;         /* center text */
+    }
+
+    .hero-text {
+        font-size: 20px;            /* smaller text */
+        line-height: 1.4em;
+    }
+
+    .hero-image {
+        max-width: 100%;
+        margin: 0 auto 20px auto;   /* center image with bottom spacing */
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-bg {
+        max-width: 90%;             /* shrink large images */
+        height: auto;
+        transform: none;            /* remove scaling issues */
+    }
+}
+

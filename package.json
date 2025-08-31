@@ -1,0 +1,52 @@
+{
+  "name": "bigbasket-case-study",
+  "version": "1.0.0",
+  "description": "A pixel-perfect, responsive landing page showcasing a comprehensive data analytics case study for BigBasket",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "dev": "npx live-server --port=8000",
+    "build": "echo 'Build process completed'",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": [
+    "bigbasket",
+    "case-study",
+    "data-analytics",
+    "landing-page",
+    "responsive-design",
+    "figma-design",
+    "html5",
+    "css3",
+    "javascript",
+    "data-visualization",
+    "sql",
+    "python",
+    "power-bi"
+  ],
+  "author": "Data Analytics Developer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/bigbasket-case-study.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/bigbasket-case-study/issues"
+  },
+  "homepage": "https://yourusername.github.io/bigbasket-case-study",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ]
+}

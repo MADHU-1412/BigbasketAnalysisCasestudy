@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BigBasket Case Study - Data Analytics</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- <link rel="stylesheet" href="stylee.css"> -->
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <button id="backToTop" title="Go to top">↑</button>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Hero Section -->
+         <div class="hero-image">
+                <img src="hero_image.png" alt="BigBasket Data Analytics" class="hero-bg">
+                <!-- <div class="logo-overlay">
+                     <img src="images/logo-1f161e.png" alt="Logo" class="logo"> 
+                </div> -->
+            </div>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 class="section-title">1. Project Overview</h1>
+                <div class="hero-text">
+                    <p>Analyzing BigBasket's product and sales data to uncover insights.</p>
+                    <p><strong>Objectives:</strong></p>
+                    <ul>
+                        <li>Clean and preprocess raw BigBasket product data.</li>
+                        <li>Use SQL to query, filter, and aggregate key insights.</li>
+                        <li>Perform exploratory data analysis (EDA) in Python.</li>
+                        <li>Build visualizations and dashboards in Power BI.</li>
+                        <li>Derive actionable business recommendations for BigBasket.</li>
+                    </ul>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Dataset Section -->
+        <section class="dataset-section">
+            <div class="section-content">
+                <h2 class="section-title">2. Dataset</h2>
+                <div class="dataset-info">
+                    <div class="dataset-image">
+                        <img src="dataset_overview-752403.png" alt="Dataset Overview">
+                    </div>
+                    <div class="dataset-details">
+                        <div class="dataset-text">
+                            <p><strong>Size:</strong> 8500+ rows</p>
+                            <p><strong>Features:</strong></p>
+                            <ul>
+                                <li><strong>Product Details:</strong> Product ID, Name, Brand, Category, Sub-Category</li>
+                                <li><strong>Pricing Information:</strong> MRP, Discounted Price, % Off</li>
+                                <li><strong>Customer Feedback:</strong> Ratings, Reviews</li>
+                            </ul>
+                        </div>
+<a href="https://github.com/MADHU-1412/BigbasketAnalysis/blob/main/BigBasket_Data.csv" class="tag dataset-tag" 
+   style="text-decoration: none; color: #fff;"    target="_blank" 
+   rel="noopener noreferrer">
+   Dataset
+</a>
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SQL Section -->
+        <section class="sql-section">
+            <div class="section-content">
+                <h2 class="section-title">3. SQL Analysis</h2>
+                <div class="sql-content">
+                    <div class="sql-image">
+                        <img src="sql_analysis-5151ff.png" alt="SQL Analysis">
+                    </div>
+                    <div class="sql-details">
+                        <h3>Structured Query Language</h3>
+                        <div class="sql-text">
+                            <p>Using SQL, the dataset was cleaned and analyzed to derive insights.</p>
+                            <p><strong>Data Cleaning:</strong> Standardized values removed inconsistencies.</p>
+                            <p><strong>Aggregations:</strong></p>
+                            <p>By Outlet (Size, Location, Type, Year): Sales trends and distribution across outlets.</p>
+                            <p><strong>Insights:</strong></p>
+                            <ul>
+                                <li>Top-selling categories generate the most revenue.</li>
+                                <li>Larger outlets and certain locations drive higher sales.</li>
+                                <li>Consumer preference differs between "Low Fat" and "Regular" items.</li>
+                            </ul>
+                        </div>
+<a href="https://github.com/MADHU-1412/BigbasketAnalysis/blob/main/SQLQuery2.sql" class="tag sql-tag" style="text-decoration: none; color: #fff;"    target="_blank" 
+   rel="noopener noreferrer">SQL</a>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SQL Query Examples -->
+        <section class="sql-queries">
+            <div class="queries-grid">
+                <div class="query-item">
+                    <img src="sql_query_2-12f010.png" alt="SQL Query 2">
+                    <p>By Category (Item_Type): Total/Avg Sales, No. of Items, Avg Ratings → identified top-selling categories.</p>
+                </div>
+                <div class="query-item wide">
+                    <img src="sql_query_2-12f010.png" alt="SQL Query 3">
+                    <p>Pivot Analysis: Compared sales of Low Fat vs. Regular items by outlet location.</p>
+                </div>
+                <div class="query-item">
+                    <img src="SQLQuery1.sql.png" alt="SQL Query 1">
+                    <p>Data Cleaning: Standardized values (e.g., Item_Fat_Content → "Low Fat", "Regular"), removed inconsistencies.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Python Section -->
+        <section class="python-section">
+            <div class="section-content">
+                <h2 class="section-title">4. Python</h2>
+                <div class="python-content">
+                    <div class="python-tools">
+                        <img src="data_analytics_1-481298.png" alt="Data Analytics Tools">
+                        <div class="tools-info">
+                            <div class="tools-text">
+                                <p><strong>Tools:</strong> pandas, numpy, matplotlib, seaborn</p>
+                                <p><strong>Exploratory Analysis (EDA):</strong></p>
+                                <p>Checked dataset shape, column info, and cleaned categorical fields (e.g., standardized Item Fat Content).</p>
+                                <p>Calculated KPIs: total sales, average sales, item count, and average ratings.</p>
+                            </div>
+ <a href="https://github.com/MADHU-1412/BigbasketAnalysis/blob/main/BigBasket%20Analysis%20(1).ipynb" class="tag python-tag" 
+   style="text-decoration: none; color: #fff;"    target="_blank" 
+   rel="noopener noreferrer">
+   Python
+</a>
+
+                        </div>
+                    </div>
+                    
+                    <div class="visual-analysis">
+                        <h3>Visual Analysis:</h3>
+                        <div class="charts-grid">
+                            <div class="chart-item">
+                                <img src="visual_analysis-57d2e6.png" alt="Visual Analysis Overview">
+                                <img src="p5-6be90d.png" alt="Chart P5" class="overlay-chart">
+                            </div>
+                            <div class="chart-item">
+                                <img src="p2-5dce3d.png" alt="Chart P2">
+                            </div>
+                            <div class="chart-item">
+                                <img src="p3-265eaf.png" alt="Chart P3">
+                            </div>
+                            <div class="chart-item">
+                                <img src="p4-27720e.png" alt="Chart P4">
+                            </div>
+                            <div class="chart-item">
+                                <img src="p1-3d701b.png" alt="Chart P1">
+                            </div>
+                        </div>
+                        <div class="key-insights">
+                            <img src="key_insights-6c82b9.png" alt="Key Insights">
+                            <div class="insights-text">
+                                <p><strong>Key Insights:</strong></p>
+                                <ul>
+                                    <li>Top-selling categories dominate total sales, showing customer preference concentration.</li>
+                                    <li>Outlet size and location significantly influence sales volume, with larger outlets and certain tiers outperforming others.</li>
+                                    <li>Consumer choices vary: Regular and Low Fat products perform differently across outlet locations.</li>
+                                    <li>Older outlets still contribute strongly, suggesting customer loyalty and brand stickiness.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Power BI Section -->
+        <section class="powerbi-section">
+            <div class="section-content">
+                <h2 class="section-title">5. Power BI</h2>
+                <div class="powerbi-content">
+                    <div class="powerbi-description">
+                        <div class="description-text">
+                            <p>An interactive Power BI dashboard was built to track sales, ratings, and item counts with drilldowns by category, brand, outlet size, and location.</p>
+                            <p>It highlights that top categories most revenue, while larger outlets and metro-tier locations perform best.</p>
+                            <p>The analysis also shows that deep discounts don't always improve ratings, guiding smarter pricing strategies.</p>
+                        </div>
+                        <img src="powerbi_description-15b864.png" alt="Power BI Description">
+                    </div>
+                    
+                    <div class="powerbi-dashboards">
+                        <div class="dashboard-main">
+                            <img src="powerbi_dashboard-7512f5.png" alt="Power BI Dashboard" class="main-dashboard">
+                        </div>
+<div class="dashboard-secondary"> 
+    <video autoplay muted loop playsinline controlslist="nodownload" class="dashboard-video">
+        <source src="bb.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+
+                        <div class="dashboard-charts">
+                            <img src="powerbi_chart_1-64b42a.png" alt="Power BI Chart 1">
+                            <img src="powerbi_chart_2.png" alt="Power BI Chart 2">
+                            <img src="powerbi_chart_3-75dc98.png" alt="Power BI Chart 3">
+                            <img src="powerbi_chart_4-69375c.png" alt="Power BI Chart 4">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
